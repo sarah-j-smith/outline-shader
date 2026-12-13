@@ -1,25 +1,18 @@
 import Phaser from './lib/phaser.js';
-import { SCENE_KEYS } from './common/scene-keys.js';
-import { GameScene } from './scenes/game-scene.js';
-import { PreloadScene } from './scenes/preload-scene.js';
+import { Example } from './scenes/shader-scene.js';
+import {CONFIG} from "./common/config.js";
 
 /** @type {Phaser.Types.Core.GameConfig} */
-const gameConfig = {
-  type: Phaser.CANVAS,
-  pixelArt: true,
-  roundPixels: true,
-  scale: {
-    parent: 'game-container',
-    width: 640,
-    height: 480,
-    autoCenter: Phaser.Scale.CENTER_BOTH,
-    mode: Phaser.Scale.FIT,
-  },
-  backgroundColor: '#000000',
+const config = {
+  scale: { mode: Phaser.Scale.FIT },
+  type: Phaser.WEBGL,
+  width: CONFIG.GAME_WIDTH,
+  height: CONFIG.GAME_HEIGHT,
+  backgroundColor: '#1a1e2e',
+  parent: 'game-container',
 };
 
-const game = new Phaser.Game(gameConfig);
+const game = new Phaser.Game(config);
 
-game.scene.add(SCENE_KEYS.PRELOAD_SCENE, PreloadScene);
-game.scene.add(SCENE_KEYS.GAME_SCENE, GameScene);
-game.scene.start(SCENE_KEYS.PRELOAD_SCENE);
+game.scene.add('shader_demo', Example);
+game.scene.start('shader_demo');
