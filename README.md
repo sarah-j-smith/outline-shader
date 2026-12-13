@@ -1,8 +1,13 @@
-# Phaser 4 - Game Template with NavMesh
+# Phaser 4 - Outline Shader Demo
 
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-Forked from the excellent project by [Scott Westover / Dev Share Academy.](https://github.com/devshareacademy/phaser-4-basic-js-template)
+A demo of outlining a sprite using a shader, taken from the Phaser [examples repo](https://github.com/phaserjs/examples/blob/master/public/src/renderer/custom%20shader%20and%20filter.js). Here
+the yellow outline is added around the Phaser logo with a fragment shader. It can be varied in thickness.
+
+![Nav mesh demo](./shader-outline.png)
+
+This is built on the [Phaser 4 Template](https://github.com/sarah-j-smith/phaser-4-basic-js-template) that I forked from the excellent project by [Scott Westover / Dev Share Academy.](https://github.com/devshareacademy/phaser-4-basic-js-template)
 
 A barebones, command line-oriented template for [Phaser 4](https://github.com/photonstorm/phaser) using JavaScript & Node.
 
@@ -14,8 +19,6 @@ This template includes `NavMesh` which can be used to find paths around a map, a
 player characters or NPCs follow that path.  Some demo code is included on how to use it, and
 an example Tiled map is included with nav data.  You can add nav mesh with code as well so
 Tiled is not required.
-
-![Nav mesh demo](./nav-demo.gif)
 
 ## Requirements
 
